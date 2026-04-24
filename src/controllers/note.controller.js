@@ -43,3 +43,18 @@ exports.getNotesByCategory = async (req, res) => {
         res.status(500).json({ success: false, message: error.message, data: null });
     }
 };
+
+exports.getNotesByStatus = async (req, res) => {
+    try {
+        const isPinnedParam = req.params.isPinned;
+        if (isPinnedParam !== "true" && isPinnedParam !== "false") {
+            return res.status(400).json({ success: false, message: "isPinned must be true or false", data: null });
+        }
+        const isPinned = isPinnedParam === "true";
+        const notes = await Note.find({ isPinned });
+        const message = isPinned ? "Fetched all pinned notes" : "Fetched all unpinned notes";
+        res.status(200).json({ success: true, message, count: notes.length, data: notes });
+    } catch (error) {
+        res.status(500).json({ success: false, message: error.message, data: null });
+    }
+};
