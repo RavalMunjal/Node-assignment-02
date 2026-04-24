@@ -20,3 +20,4 @@ router.get('/:id/summary', controller.getNoteSummary);
 router.get('/:id', controller.getNoteById);
 router.put('/:id', controller.replaceNote);
 router.patch('/:id', controller.updateNote);
+router.delete('/:id', controller.deleteNote);
