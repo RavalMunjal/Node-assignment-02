@@ -10,3 +10,4 @@ router.get('/filter', controller.filterNotes);
 router.get('/filter/pinned', controller.getPinnedNotes);
 router.get('/filter/category', controller.filterByCategory);
 router.get('/filter/date-range', controller.filterByDateRange);
+router.get('/paginate', controller.paginateNotes);
