@@ -4,3 +4,4 @@ const controller = require('../controllers/note.controller');
 
 router.post('/bulk', controller.createBulkNotes);
 router.delete('/bulk', controller.deleteBulkNotes);
+router.get('/category/:category', controller.getNotesByCategory);
