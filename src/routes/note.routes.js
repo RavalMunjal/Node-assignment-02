@@ -13,3 +13,4 @@ router.get('/filter/date-range', controller.filterByDateRange);
 router.get('/paginate', controller.paginateNotes);
 router.get('/paginate/category/:category', controller.paginateByCategory);
 router.get('/sort', controller.sortNotes);
+router.get('/sort/pinned', controller.sortPinnedNotes);
