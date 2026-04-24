@@ -6,3 +6,4 @@ router.post('/bulk', controller.createBulkNotes);
 router.delete('/bulk', controller.deleteBulkNotes);
 router.get('/category/:category', controller.getNotesByCategory);
 router.get('/status/:isPinned', controller.getNotesByStatus);
+router.get('/filter', controller.filterNotes);
