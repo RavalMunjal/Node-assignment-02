@@ -17,3 +17,4 @@ router.get('/sort/pinned', controller.sortPinnedNotes);
 router.post('/', controller.createNote);
 router.get('/', controller.getAllNotes);
 router.get('/:id/summary', controller.getNoteSummary);
+router.get('/:id', controller.getNoteById);
