@@ -15,3 +15,4 @@ router.get('/paginate/category/:category', controller.paginateByCategory);
 router.get('/sort', controller.sortNotes);
 router.get('/sort/pinned', controller.sortPinnedNotes);
 router.post('/', controller.createNote);
+router.get('/', controller.getAllNotes);
